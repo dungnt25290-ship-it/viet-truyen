@@ -1,0 +1,14 @@
+# KEY BÍ MẬT — tuyệt đối không đẩy lên GitHub
+.env
+
+# Truyện sinh ra (mỗi người tự sinh, không đẩy lên repo)
+truyen/*.md
+
+# Backup DNA tự học (sinh lúc chạy)
+memory/*.bak-*
+style-drama.md.bak-*
+
+# Rác hệ thống
+.DS_Store
+__pycache__/
+*.pyc

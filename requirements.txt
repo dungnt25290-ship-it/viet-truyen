@@ -1,0 +1,5 @@
+# KHÔNG cần cài gì cả — engine gọi DeepSeek bằng thư viện chuẩn của Python (urllib).
+# Chỉ cần Python 3 (bản nào cũng được, 3.8+).
+#
+# Kiểm tra Python đã có chưa:
+#   python3 --version
